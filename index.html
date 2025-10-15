@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>MYSHOP | Ecommerce Website Design</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="container">
+	  <div class="navbar">
+	    <div class="logo">
+		     <img src="images/logo.png" width="125px" alt="LOGO MYSHOP">
+	    </div>
+	    <nav>
+  <ul id="MenuItems">
+    <li><a href="#">Accueil</a></li>
+
+    <li class="dropdown">
+      <a href="#">Femme</a>
+      <ul class="submenu">
+        <li><a href="female/vetements.html">vetements</a></li>
+        <li><a href="female/chaussures.html">Chaussures</a></li>
+        <li><a href="female/accessoires.html">Accessoires</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#">Homme</a>
+      <ul class="submenu">
+        <li><a href="male/vetements.html">vetements</a></li>
+        <li><a href="male/chaussures.html">Chaussures</a></li>
+        <li><a href="male/accessoires.html">Accessoires</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Fille</a>
+      <ul class="submenu">
+        <li><a href="girl/vetements.html">vetements</a></li>
+        <li><a href="girl/chaussures.html">Chaussures</a></li>
+        <li><a href="girl/accessoires.html">Accessoires</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="#">Garçon</a>
+      <ul class="submenu">
+        <li><a href="boy/vetements.html">vetements</a></li>
+        <li><a href="boy/chaussures.html">Chaussures</a></li>
+        <li><a href="boy/accessoires.html">Accessoires</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Compte</a>
+      <ul class="submenu">
+        <li><a href="#">Se connecter</a></li>
+        <li><a href="#">S'inscrire</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+	    	<img src="images/cart.png" width="30px" height="30px" alt="Panier">
+	    	<img src="images/cart.png" class="menu-icon" onclick="menutoggle()"><!-------ajouter logo menu pour page resposive ------------------->
+      </div>
+       <div class="row">
+       	<div class="col-2">
+       		<h1>Soyez tendance ! <br>Ethiqe et durable</h1><br>
+       		<p>La mode éthique et durable, c’est l’alliance du style et du respect. Des pièces responsables, conçues pour durer, fabriquées dans de bonnes conditions et avec des matières écoresponsables.</p>
+       		<a href="" class="btn">Découvrez dès maintenant &#8594;</a>
+       	</div>
+       	<div class="col-2">
+       		<video autoplay muted loop playsinline style="max-width: 100%; height: auto;">
+       			<source src="images/moment.mp4" type="video/mp4">
+       		</video>
+       	</div>
+       </div>
+	</div>
+</div>
+
+
+<!-------- featured categories -------------->
+<div class="categories">
+	<div class="small-container">
+		<div class="row">
+		<div class="col-3">
+			<img src="images/enfant/vetements/basfille/bas1.jpg">
+		</div>
+		<div class="col-3">
+			<img src="images/femme/vetements/tshirt/tshirt10.jpg">
+		</div>
+		<div class="col-3">
+			<img src="images/homme/vetements/hauts/chemises/h1.jpg">
+		</div>
+	   </div>
+	</div>	
+</div>
+<!-------- featured products -------------->
+<div class="small-container">
+	<h2 class="title">Featured Products</h2>
+	<div class="row">
+		<div class="col-4">
+			<img src="images/enfant/accessoires/acfille/acf1.jpg">
+			<h4>Collier pour fille</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-o" ></i>
+			</div>
+			<p>6.00€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/enfant/accessoires/acgarçon/acg24.jpg">
+			<h4>Peignoir pour garçon</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-o" ></i>
+			</div>
+			<p>15.00€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/femme/accessoires/autres/a6.jpg">
+			<h4>Bracelet femme</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-half-o" ></i>
+			</div>
+			<p>13.50€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/femme/accessoires/sac/s1.jpg">
+			<h4>Sac à main</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-half-o" ></i>
+			</div>
+			<p>20.99€</p>
+		</div>
+	</div>
+		<h2 class="title">Latest Products</h2>
+		<div class="row">
+		<div class="col-4">
+			<img src="images/femme/vetements/robes/robe1.jpg">
+			<h4>Robe noire maxi</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-o" ></i>
+			</div>
+			<p>29.00€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/femme/chaussures/talons/t1.jpg">
+			<h4>Red Printed T-Shirts</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-o" ></i>
+			</div>
+			<p>50.00€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/homme/vetements/pantalons/p20.jpg">
+			<h4>Short noir</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-half-o" ></i>
+			</div>
+			<p>17.90€</p>
+		</div>
+		<div class="col-4">
+			<img src="images/homme/vetements/pantalons/p16.jpg">
+			<h4>Short été</h4>
+			<div class="rating">
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star"></i>
+				<i class="fa fa-star-half-o" ></i>
+			</div>
+			<p>17.90€</p>
+		</div>
+	</div>
+</div>
+<!-------------offer-------------------------->
+<div class="offer">
+	<div class="small-container">
+		<div class="row">
+			<div class="col-2" class="offer-img">
+				<img src="images/montre.jpg">
+			</div>
+			<div class="col-2">
+				<p>Exclusivement disponible sur notre boutique en ligne. Aurorex - L’alliance parfaite entre précision et élégance. Cette montre exclusive, conçue pour les amateurs de raffinement, allie un design intemporel à une technologie de pointe. Chaque détail reflète l’excellence, pour un style unique qui ne passe pas inaperçu.</p>
+				<h1>Aurorex </small>
+				<a href="" class="btn">Achetez dès maintenant &#8594;</a>
+			</div>
+		</div>
+	</div>
+</div>
+<!------------------testimonial------------>
+<div class="testimonial">
+	<div class="small-container">
+		<div class="row">
+			<div class="col-3">
+				<i class="fa fa-quote-left"></i>
+				<p>v Emballage soigné, produit arrivé en parfait état. Très contente de mon expérience, merci ! </p>
+				<div class="rating">
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star-half-o" ></i>
+			    </div>
+			    <img src="images/personne1.png">
+			    <h3>Cédric Jean</h3>
+			</div>
+			<div class="col-3">
+				<i class="fa fa-quote-left"></i>
+				<p>Livraison rapide et produit conforme à la description. Très satisfait de mon achat, je recommande !</p>
+				<div class="rating">
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star-half-o" ></i>
+			    </div>
+			    <img src="images/personne2.png">
+			    <h3>Rachel Zane</h3>
+			</div>
+			<div class="col-3">
+				<i class="fa fa-quote-left"></i>
+				<p> Excellent service client, article de qualité. Je reviendrai sans hésiter.</p>
+				<div class="rating">
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star"></i>
+				    <i class="fa fa-star-half-o" ></i>
+			    </div>
+			    <img src="images/personne3.png">
+			    <h3>Anna Jones</h3>
+			</div>
+		</div>
+	</div>
+</div>
+<!---------------- brands---------------->
+<div class="brands">
+	<div class="small-container">
+		<div class="row">
+			<div class="col-5">
+				<img src="images/buy-1.jpg">
+			</div>
+			<div class="col-5">
+				<img src="images/buy-2.jpg">
+			</div>
+			<div class="col-5">
+				<img src="images/buy-3.jpg">
+			</div>
+			<div class="col-5">
+				<img src="images/category-1.jpg">
+			</div>
+			<div class="col-5">
+				<img src="images/category-3.jpg">
+			</div>
+		</div>
+	</div>
+</div>
+<!------------------------footer------------------>
+
+<div class="footer">
+	<div class="container">
+		<div class="row">
+			<div class="footer-col-1">
+				<h3>Télécharger notre application</h3>
+				<p>Télécharger l'application sur Android ou ios</p>
+				<div class="app-logo">
+					<img src="images/ios.png"><!-------logo à ajouter------->
+					<img src="images/android.png"><!------logo à ajouter---------->
+				</div>
+			</div>
+			<div class="footer-col-2">
+				<img src="images/logo.png">
+				<p>Notre objectif est de rendre durablement accessible au plus grand nombre le plaisir et les bienfaits de la mode</p>
+			</div>
+			<div class="footer-col-3">
+				<h3>Liens utiles</h3>
+				<ul>
+					<li>Coupons</li>
+					<li>Articles de blog</li>
+					<li>Politique de retour</li>
+					<li>Rejoindre affiliation</li>
+				</ul>
+			</div>
+			<div class="footer-col-4">
+				<h3>Suivez-nous</h3>
+				<ul>
+					<li>Facebook</li>
+					<li>Twitter</li>
+					<li>Instagram</li>
+					<li>Youtube</li>
+				</ul>
+			</div>
+		</div>
+		<hr>
+		<p class="Copyright">Copyright 2025 - Easy Tutorials</p>
+	</div>
+</div>
+<!----------------js for toggle menu-------------->
+<script>
+	var MenuItems = document.getElementById("MenuItems");
+	MenuItems.style.maxHeight = "0px";
+	function menutoggle(){
+		if(MenuItems.style.maxHeight == "0px")
+		{
+			MenuItems.style.maxHeight = "20px";
+		}
+		else
+		{
+			MenuItems.style.maxHeight = "0px";
+		}
+	}
+</script>
+
+</body>
+</html>
